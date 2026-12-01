@@ -2,7 +2,7 @@
 
 ### Ngô Hữu Chí Quang
 
-IT Student · Developer · Content Creator
+IT Student · Developer
 <br>
 Da Nang, Vietnam 🇻🇳
 
@@ -23,7 +23,7 @@ Da Nang, Vietnam 🇻🇳
 
 > IT student at DUT who writes code, speaks three languages, and makes YouTube videos for 51K people.
 
-I'm studying **IT & Japanese Language** at [Da Nang University of Technology](https://dut.udn.vn/). My time splits between competitive programming, building web apps with React & TypeScript, and creating content.
+I'm studying **IT & Japanese Language** at [Da Nang University of Technology](https://dut.udn.vn/). My time splits between competitive programming, building web apps with React & TypeScript.
 
 Vietnamese · English · Japanese *(N3 Level)*
 
@@ -34,7 +34,6 @@ Vietnamese · English · Japanese *(N3 Level)*
 - 🏅 **Japanese Speech Contest** - Consolation prize, 2026
 - 🥈 **Code League 2025** — Silver Medal @ DUT
 - 🏅 **Young IT Contest** — 2nd Prize, 2023 & 2024
-- 📺 **YouTube** — 50K+ Subscribers
 - 🎓 **National Exam 2024** — 25.8/30 · 9.4/10 English
 - 📖 **IELTS** — 5.5 with 7.0 Reading
 
@@ -60,5 +59,5 @@ Vietnamese · English · Japanese *(N3 Level)*
 ---
 
 <div align="center">
-  <sub>Easy-going, friendly, and always eager to learn ✌️</sub>
+  <sub>Easy-going, Open-mind, friendly, and always eager to learn ✌️</sub>
 </div>
