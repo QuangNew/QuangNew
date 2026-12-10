@@ -59,5 +59,5 @@ Vietnamese · English · Japanese *(N3 Level)*
 ---
 
 <div align="center">
-  <sub>Easy-going, Open-mind, friendly, and always eager to learn ✌️</sub>
+  <sub>Easy-going, Open-mind, friendly, and always eager to learn</sub>
 </div>
