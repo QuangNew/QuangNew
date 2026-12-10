@@ -19,10 +19,10 @@
 
 | プロジェクト | 概要 | 技術スタック | リンク |
 | :--- | :--- | :--- | :--- |
-| [**ReliefConnect**](https://github.com/QuangNew/Website-to-support-people-in-need) | 災害支援リアルタイムマップ（4名チームのリーダー兼BE担当） | `.NET 10` · `React` · `PostGIS` · `Azure` | [本番](https://hotrocuutro.site/) · [デモ](https://github.com/QuangNew/Website-to-support-people-in-need#demo) |
-| [**Kakehashi · かけはし**](https://github.com/QuangNew/Kakehashi) | 日越リアルタイム字幕＆ローカルGPU対応AI会議コパイロット | `Rust` · `Tauri` · `React` · `Whisper` | [Repo](https://github.com/QuangNew/Kakehashi) |
-| [**VietHandOCR**](https://github.com/QuangNew/VietOCR_Handwriting) | マルチプラットフォーム手書き文字認識（`CER -11.3%`・`WER -20.3%`） | `Flutter` · `Rust` · `.NET 10` · `Python` | [デモ](https://github.com/QuangNew/VietOCR_Handwriting#demo-video) · [評価](https://github.com/QuangNew/VietOCR_Handwriting#kết-quả-đánh-giá-đã-kiểm-chứng) |
-| [**スマートキッチン安全IoT**](https://github.com/QuangNew/nhabepthongminh-iot) | 電源絶縁リレー・オフライン自律安全を備えた3層分散IoTシステム | `ESP32` · `RPi 4B` · `Android` | [構成](https://github.com/QuangNew/nhabepthongminh-iot#kiến-trúc-hệ-thống) · [CI](https://github.com/QuangNew/nhabepthongminh-iot/actions/workflows/ci.yml) |
+| [**ReliefConnect**](https://github.com/QuangNew/Website-to-support-people-in-need) | 災害支援リアルタイムマップ（4名チームのリーダー兼BE担当） | `.NET 10` · `React`<br>`PostGIS` · `Azure` | [本番](https://hotrocuutro.site/) · [デモ](https://github.com/QuangNew/Website-to-support-people-in-need#demo) |
+| [**Kakehashi · か⁠け⁠は⁠し**](https://github.com/QuangNew/Kakehashi) | 日越リアルタイム字幕＆ローカルGPU対応AI会議コパイロット | `Rust` · `Tauri`<br>`React` · `Whisper` | [Repo](https://github.com/QuangNew/Kakehashi) |
+| [**VietHandOCR**](https://github.com/QuangNew/VietOCR_Handwriting) | マルチプラットフォーム手書き文字認識（CER −11.3%・WER −20.3%） | `Flutter` · `Rust`<br>`.NET 10` · `Python` | [デモ](https://github.com/QuangNew/VietOCR_Handwriting#demo-video) · [評価](https://github.com/QuangNew/VietOCR_Handwriting#kết-quả-đánh-giá-đã-kiểm-chứng) |
+| [**ス⁠マ⁠ー⁠ト⁠キ⁠ッ⁠チ⁠ン⁠IoT**](https://github.com/QuangNew/nhabepthongminh-iot) | 電源絶縁リレー・オフライン自律安全を備えた3層分散IoT | `ESP32` · `RPi 4B`<br>`Android` · `CI` | [構成](https://github.com/QuangNew/nhabepthongminh-iot#kiến-trúc-hệ-thống) · [CI](https://github.com/QuangNew/nhabepthongminh-iot/actions/workflows/ci.yml) |
 
 ### 経歴・資格・課外活動
 

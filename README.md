@@ -19,10 +19,10 @@
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| [**ReliefConnect**](https://github.com/QuangNew/Website-to-support-people-in-need) | Real-time disaster SOS & relief map platform; led 4-person team & backend | `.NET 10` · `React` · `PostGIS` · `Azure` | [Live](https://hotrocuutro.site/) · [Demo](https://github.com/QuangNew/Website-to-support-people-in-need#demo) |
-| [**Kakehashi · かけはし**](https://github.com/QuangNew/Kakehashi) | Windows JP ⇄ VN live subtitles & local GPU AI meeting copilot | `Rust` · `Tauri` · `React` · `Whisper` | [Repo](https://github.com/QuangNew/Kakehashi) |
-| [**VietHandOCR**](https://github.com/QuangNew/VietOCR_Handwriting) | Multi-platform Vietnamese handwriting OCR (`CER -11.3%`, `WER -20.3%`) | `Flutter` · `Rust` · `.NET 10` · `Python` | [Demo](https://github.com/QuangNew/VietOCR_Handwriting#demo-video) · [Eval](https://github.com/QuangNew/VietOCR_Handwriting#kết-quả-đánh-giá-đã-kiểm-chứng) |
-| [**Smart Kitchen IoT**](https://github.com/QuangNew/nhabepthongminh-iot) | 3-tier kitchen safety monitoring with isolated relay & offline failsafe | `ESP32` · `RPi 4B` · `Android` | [Arch](https://github.com/QuangNew/nhabepthongminh-iot#kiến-trúc-hệ-thống) · [CI](https://github.com/QuangNew/nhabepthongminh-iot/actions/workflows/ci.yml) |
+| [**ReliefConnect**](https://github.com/QuangNew/Website-to-support-people-in-need) | Real-time disaster SOS map platform; 4-person team lead & backend | `.NET 10` · `React`<br>`PostGIS` · `Azure` | [Live](https://hotrocuutro.site/) · [Demo](https://github.com/QuangNew/Website-to-support-people-in-need#demo) |
+| [**Kakehashi · か⁠け⁠は⁠し**](https://github.com/QuangNew/Kakehashi) | Windows JP ⇄ VN live subtitles & local GPU AI meeting copilot | `Rust` · `Tauri`<br>`React` · `Whisper` | [Repo](https://github.com/QuangNew/Kakehashi) |
+| [**VietHandOCR**](https://github.com/QuangNew/VietOCR_Handwriting) | Vietnamese handwriting OCR suite (CER −11.3%, WER −20.3%) | `Flutter` · `Rust`<br>`.NET 10` · `Python` | [Demo](https://github.com/QuangNew/VietOCR_Handwriting#demo-video) · [Eval](https://github.com/QuangNew/VietOCR_Handwriting#kết-quả-đánh-giá-đã-kiểm-chứng) |
+| [**Smart Kitchen IoT**](https://github.com/QuangNew/nhabepthongminh-iot) | 3-tier kitchen safety system with isolated relay & offline failsafe | `ESP32` · `RPi 4B`<br>`Android` · `CI` | [Arch](https://github.com/QuangNew/nhabepthongminh-iot#kiến-trúc-hệ-thống) · [CI](https://github.com/QuangNew/nhabepthongminh-iot/actions/workflows/ci.yml) |
 
 ### Credentials, Experience & Activities
 
