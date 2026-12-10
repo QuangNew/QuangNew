@@ -28,9 +28,11 @@
 
 | Period | Record |
 | :--- | :--- |
-| `2024.09 – 2028.08` | **Da Nang University of Technology** — IT & Japanese Language *(expected)* |
-| `2025.03 – 2026.06` | **Programming Tutor** *(Part-time)* — Python, Scratch & logical thinking for middle-school students |
-| `2026.07 · 2026.06` | **JLPT N3** · **Japrise Conversation A2** · **Japanese Speech Contest 2026** *(Honorable Mention)* |
-| `2025.07 · 2023–24` | **Code League 2025** Silver Medal @ DUT · **Da Nang Young IT Contest** 2nd (2024) & 3rd (2023) |
-| `2024.04 · 2025.12` | **IELTS 5.5** *(Reading 7.0)* · **Gemini University Student Certificate** |
-| **Activities** | Class Monitor · *Nippon Oi* & *Vietnam–Japan Festival 2026* · Japanese pop-culture YouTube channel (`51K+` subs) & `32K+` community |
+| `2023.04⁠–⁠2024.05` | **Da Nang Young IT Contest** — 3rd Prize (2023) & 2nd Prize (2024) |
+| `2024.04` | **IELTS 5.5** *(Reading 7.0)* |
+| `2024.09⁠–⁠2028.08` | **Da Nang University of Technology** — IT & Japanese Language *(expected)* |
+| `2025.03⁠–⁠2026.06` | **Programming Tutor** *(Part-time)* — Python, Scratch & logical thinking for middle-school students |
+| `2025.07` | **Code League 2025** — Silver Medal @ DUT |
+| `2025.12` | **Gemini University Student Certificate** |
+| `2026.03⁠–⁠2026.07` | **Japanese Speech Contest** *(Honorable Mention, 03)* · **Japrise A2** *(06)* · **JLPT N3** *(07)* |
+| **Activities** | Class Monitor · *Nippon Oi* & *Vietnam–Japan Festival 2026* · Japanese pop-culture YouTube (`51K+` subs) & `32K+` community |
