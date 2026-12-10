@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 214" width="840" height="214" role="img" aria-label="Ngô Hữu Chí Quang — Engineering Rirekisho">
+  <style>
+    .sans { font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'SFMono-Regular', 'Consolas', 'Liberation Mono', monospace; }
+    .serif { font-family: 'Yu Mincho', 'Hiragino Mincho ProN', 'MS PMincho', Georgia, serif; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-dot { animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+
+  <!-- Washi / Sumi Sheet Background -->
+  <rect x="1" y="1" width="838" height="212" rx="8" fill="#12161D" stroke="#2A3240" stroke-width="1"/>
+  <path d="M 1 9 A 8 8 0 0 1 9 1 L 831 1 A 8 8 0 0 1 839 9 L 839 39 L 1 39 Z" fill="#181E27"/>
+  <line x1="1" y1="39" x2="839" y2="39" stroke="#232B38" stroke-width="1"/>
+
+  <!-- Subtle JIS Registration Crosshair (optically aligned with header strip) -->
+  <path d="M 14 16.5 L 14 22.5 M 11 19.5 L 17 19.5" stroke="#E05242" stroke-width="1.1" opacity="0.75"/>
+
+  <!-- Top Header Strip -->
+  <text x="26" y="23.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#A8B2C1">エンジニア職務経歴書  //  ENGINEERING RIREKISHO</text>
+
+  <!-- Status Pill -->
+  <rect x="584" y="9" width="232" height="21" rx="10.5" fill="#0D2B22" stroke="#16533F" stroke-width="1"/>
+  <circle cx="599" cy="19.5" r="3.5" fill="#34D399" class="live-dot"/>
+  <text x="611" y="23.5" class="mono" font-size="10" font-weight="600" fill="#34D399">2028年卒 · 日本企業インターン／新卒</text>
+
+  <!-- Identity Section -->
+  <text x="24" y="65" class="sans" font-size="11.5" letter-spacing="1.6" fill="#7C8798">ゴ・フウ・チ・クアン</text>
+  <text x="24" y="100" class="sans" font-size="29" font-weight="700" fill="#F3F1EC">Ngô Hữu Chí Quang</text>
+  <text x="24" y="127" class="sans" font-size="13" fill="#A8B2C1">ダナン工科大学 情報技術学部 日本語ITコース（24T_Nhat1・3年）</text>
+
+  <!-- Traditional Japanese Hanko Seal (光 = Quang / Light) -->
+  <g transform="rotate(-4 756 91)">
+    <circle cx="756" cy="91" r="33" fill="none" stroke="#E05242" stroke-width="2.2"/>
+    <circle cx="756" cy="91" r="28.5" fill="none" stroke="#E05242" stroke-width="0.9" opacity="0.75"/>
+    <text x="756" y="103" text-anchor="middle" class="serif" font-size="33" font-weight="700" fill="#E05242">光</text>
+  </g>
+  <text x="756" y="139" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#7C8798">@QuangNew</text>
+
+  <!-- Bottom 3-Column Metadata Grid -->
+  <line x1="24" y1="152" x2="816" y2="152" stroke="#232B38" stroke-width="1"/>
+  <line x1="296" y1="163" x2="296" y2="200" stroke="#232B38" stroke-width="1"/>
+  <line x1="588" y1="163" x2="588" y2="200" stroke="#232B38" stroke-width="1"/>
+
+  <text x="24" y="173" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#7C8798">専門領域</text>
+  <text x="24" y="194" class="sans" font-size="12.5" font-weight="600" fill="#F3F1EC">フルスタック · AI · 日越ブリッジ</text>
+
+  <text x="314" y="173" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#7C8798">語学力</text>
+  <text x="314" y="194" class="sans" font-size="12.5" font-weight="600" fill="#F3F1EC">越(母語) · 日(JLPT N3) · 英(読解 7.0)</text>
+
+  <text x="606" y="173" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#7C8798">拠点・時差</text>
+  <text x="606" y="194" class="sans" font-size="12.5" font-weight="600" fill="#F3F1EC">ベトナム・ダナン (JST -2h)</text>
+</svg>

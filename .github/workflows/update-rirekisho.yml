@@ -1,0 +1,40 @@
+name: Update Live Engineering Rirekisho
+
+on:
+  schedule:
+    # Run every Sunday at 00:00 UTC (09:00 JST)
+    - cron: "0 0 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rirekisho:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh SVGs and live project status
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: QuangNew
+        run: python scripts/update_metrics.py
+
+      - name: Commit and push updated metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ README.md README.ja.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(rirekisho): sync live GitHub metrics"
+            git push
+          fi
