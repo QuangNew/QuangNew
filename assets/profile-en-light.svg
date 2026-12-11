@@ -100,36 +100,42 @@
   <line x1="28" y1="528" x2="812" y2="528" stroke="#E5E2D9" stroke-width="1"/>
   <g transform="translate(0, 528)">
   <text x="28" y="30" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#78716C">TIMELINE &amp; ROADMAP</text>
+  <text x="812" y="30" text-anchor="end" class="mono" font-size="9.2" fill="#78716C">Career Y3 / Y5: years after joining company</text>
 
-  <line x1="96" y1="82" x2="420" y2="82" stroke="#2B4C7E" stroke-width="2.2"/>
-  <line x1="420" y1="82" x2="744" y2="82" stroke="#C23B2B" stroke-width="2" stroke-dasharray="5 4"/>
-  <line x1="744" y1="82" x2="759" y2="82" stroke="#C23B2B" stroke-width="2"/>
-  <polygon points="765,82 757,77.8 757,86.2" fill="#C23B2B"/>
+  <line x1="78" y1="82" x2="350" y2="82" stroke="#2B4C7E" stroke-width="2.2"/>
+  <line x1="350" y1="82" x2="758" y2="82" stroke="#C23B2B" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="758" y1="82" x2="773" y2="82" stroke="#C23B2B" stroke-width="2"/>
+  <polygon points="779,82 771,77.8 771,86.2" fill="#C23B2B"/>
 
-  <rect x="63.5" y="47" width="64.9" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
-  <text x="96" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2B4C7E">2023–24</text>
-  <circle cx="96" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
-  <text x="96" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1C1B18">Entered DUT</text>
-  <text x="96" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="#57534E">Young IT · IELTS 5.5</text>
-  <rect x="229.0" y="47" width="58.0" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
-  <text x="258" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2B4C7E">2025</text>
-  <circle cx="258" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
-  <text x="258" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1C1B18">Code League Silver</text>
-  <text x="258" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="#57534E">Python Tutor</text>
-  <rect x="391.0" y="47" width="58.0" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
-  <text x="420" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2B4C7E">2026</text>
-  <circle cx="420" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
-  <text x="420" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1C1B18">JLPT N3 · Japrise A2</text>
-  <text x="420" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="#57534E">ReliefConnect · VietOCR</text>
-  <rect x="553.0" y="47" width="58.0" height="19" rx="9.5" fill="#FDECE9" stroke="#F5C2B8" stroke-width="0.9"/>
-  <text x="582" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C23B2B">YEAR 3</text>
-  <circle cx="582" cy="82" r="5.2" fill="#FAF9F5" stroke="#C23B2B" stroke-width="2.3"/>
-  <text x="582" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1C1B18">Full-Stack Engineer</text>
-  <text x="582" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="#57534E">Web · DB · Cloud</text>
-  <rect x="715.0" y="47" width="58.0" height="19" rx="9.5" fill="#FDECE9" stroke="#F5C2B8" stroke-width="0.9"/>
-  <text x="744" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C23B2B">YEAR 5</text>
-  <circle cx="744" cy="82" r="5.2" fill="#FAF9F5" stroke="#C23B2B" stroke-width="2.3"/>
-  <text x="744" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1C1B18">Tech / Team Lead</text>
-  <text x="744" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="#57534E">Lead Features &amp; Team</text>
+  <rect x="45.9" y="47" width="64.3" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
+  <text x="78" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#2B4C7E">2023–24</text>
+  <circle cx="78" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
+  <text x="78" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">Entered DUT</text>
+  <text x="78" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">Young IT · IELTS 5.5</text>
+  <rect x="187.0" y="47" width="54.0" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
+  <text x="214" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#2B4C7E">2025</text>
+  <circle cx="214" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
+  <text x="214" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">Code League</text>
+  <text x="214" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">Silver · Python Tutor</text>
+  <rect x="323.0" y="47" width="54.0" height="19" rx="9.5" fill="#E8EEF7" stroke="#E5E2D9" stroke-width="0.9"/>
+  <text x="350" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#2B4C7E">2026</text>
+  <circle cx="350" cy="82" r="5.2" fill="#2B4C7E" stroke="#2B4C7E" stroke-width="2.3"/>
+  <text x="350" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">JLPT N3 · A2</text>
+  <text x="350" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">ReliefConnect · OCR</text>
+  <rect x="459.0" y="47" width="54.0" height="19" rx="9.5" fill="#FDECE9" stroke="#F5C2B8" stroke-width="0.9"/>
+  <text x="486" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#C23B2B">2028</text>
+  <circle cx="486" cy="82" r="5.2" fill="#FAF9F5" stroke="#C23B2B" stroke-width="2.3"/>
+  <text x="486" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">Graduation</text>
+  <text x="486" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">DUT (Expected)</text>
+  <rect x="585.6" y="47" width="72.7" height="19" rx="9.5" fill="#FDECE9" stroke="#F5C2B8" stroke-width="0.9"/>
+  <text x="622" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#C23B2B">CAREER Y3</text>
+  <circle cx="622" cy="82" r="5.2" fill="#FAF9F5" stroke="#C23B2B" stroke-width="2.3"/>
+  <text x="622" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">Full-Stack</text>
+  <text x="622" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">Web · DB · Cloud</text>
+  <rect x="721.6" y="47" width="72.7" height="19" rx="9.5" fill="#FDECE9" stroke="#F5C2B8" stroke-width="0.9"/>
+  <text x="758" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#C23B2B">CAREER Y5</text>
+  <circle cx="758" cy="82" r="5.2" fill="#FAF9F5" stroke="#C23B2B" stroke-width="2.3"/>
+  <text x="758" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#1C1B18">Team Lead</text>
+  <text x="758" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="#57534E">Features &amp; Mentoring</text>
   </g>
 </svg>

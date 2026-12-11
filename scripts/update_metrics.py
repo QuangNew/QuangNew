@@ -331,24 +331,28 @@ def part_timeline(lang: str, theme_name: str) -> tuple[str, int]:
 
     if lang == "ja":
         title = "経歴・キャリア目標"
+        note = "入社年数は就職後の目標"
         nodes = [
-            ("2023–24", "ダナン工科大学", "ヤングIT 2位/3位 · IELTS 5.5", False),
-            ("2025", "Code League 銀賞", "中学生向けPython講師", False),
-            ("2026", "JLPT N3 · Japrise A2", "ReliefConnect · VietOCR", False),
-            ("入社3年目", "フルスタックエンジニア", "Web・DB・クラウド一貫開発", True),
-            ("入社5年目", "チームリーダー", "機能牽引・メンバー支援", True),
+            ("2023–24", "ダナン工科大", "ヤングIT · IELTS 5.5", False),
+            ("2025", "Code League 銀", "Python講師", False),
+            ("2026", "JLPT N3 · A2", "ReliefConnect · OCR", False),
+            ("2028", "卒業見込み", "ダナン工科大学", True),
+            ("入社3年目", "フルスタック", "Web・DB・クラウド", True),
+            ("入社5年目", "チームリーダー", "機能牽引・支援", True),
         ]
     else:
         title = "TIMELINE & ROADMAP"
+        note = "Career Y3 / Y5: years after joining company"
         nodes = [
             ("2023–24", "Entered DUT", "Young IT · IELTS 5.5", False),
-            ("2025", "Code League Silver", "Python Tutor", False),
-            ("2026", "JLPT N3 · Japrise A2", "ReliefConnect · VietOCR", False),
-            ("YEAR 3", "Full-Stack Engineer", "Web · DB · Cloud", True),
-            ("YEAR 5", "Tech / Team Lead", "Lead Features & Team", True),
+            ("2025", "Code League", "Silver · Python Tutor", False),
+            ("2026", "JLPT N3 · A2", "ReliefConnect · OCR", False),
+            ("2028", "Graduation", "DUT (Expected)", True),
+            ("CAREER Y3", "Full-Stack", "Web · DB · Cloud", True),
+            ("CAREER Y5", "Team Lead", "Features & Mentoring", True),
         ]
 
-    xs = [96, 258, 420, 582, 744]
+    xs = [78, 214, 350, 486, 622, 758]
     axis_y = 82
 
     nodes_svg = []
@@ -356,21 +360,22 @@ def part_timeline(lang: str, theme_name: str) -> tuple[str, int]:
         color = t["hanko"] if is_future else t["accent"]
         pill_bg = t["hanko_bg"] if is_future else t["accent_bg"]
         pill_bd = t["hanko_border"] if is_future else t["divider"]
-        pw = max(58, sum(10.5 if ord(c) > 255 else 6.4 for c in yr) + 16)
+        pw = max(54, sum(10.5 if ord(c) > 255 else 6.3 for c in yr) + 16)
         nodes_svg.append(
             f'  <rect x="{x - pw/2:.1f}" y="47" width="{pw:.1f}" height="19" rx="9.5" fill="{pill_bg}" stroke="{pill_bd}" stroke-width="0.9"/>\n'
-            f'  <text x="{x}" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="{color}">{esc(yr)}</text>\n'
+            f'  <text x="{x}" y="60" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="{color}">{esc(yr)}</text>\n'
             f'  <circle cx="{x}" cy="{axis_y}" r="5.2" fill="{t["dot_center"] if is_future else color}" stroke="{color}" stroke-width="2.3"/>\n'
-            f'  <text x="{x}" y="106" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="{t["text"]}">{esc(head)}</text>\n'
-            f'  <text x="{x}" y="122" text-anchor="middle" class="sans" font-size="9.8" fill="{t["text_sub"]}">{esc(sub)}</text>'
+            f'  <text x="{x}" y="106" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="{t["text"]}">{esc(head)}</text>\n'
+            f'  <text x="{x}" y="122" text-anchor="middle" class="sans" font-size="9.5" fill="{t["text_sub"]}">{esc(sub)}</text>'
         )
 
     body = f'''  <text x="28" y="30" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="{t['text_muted']}">{esc(title)}</text>
+  <text x="812" y="30" text-anchor="end" class="mono" font-size="9.2" fill="{t['text_muted']}">{esc(note)}</text>
 
   <line x1="{xs[0]}" y1="{axis_y}" x2="{xs[2]}" y2="{axis_y}" stroke="{t['accent']}" stroke-width="2.2"/>
-  <line x1="{xs[2]}" y1="{axis_y}" x2="{xs[4]}" y2="{axis_y}" stroke="{t['hanko']}" stroke-width="2" stroke-dasharray="5 4"/>
-  <line x1="{xs[4]}" y1="{axis_y}" x2="{xs[4] + 15}" y2="{axis_y}" stroke="{t['hanko']}" stroke-width="2"/>
-  <polygon points="{xs[4] + 21},{axis_y} {xs[4] + 13},{axis_y - 4.2} {xs[4] + 13},{axis_y + 4.2}" fill="{t['hanko']}"/>
+  <line x1="{xs[2]}" y1="{axis_y}" x2="{xs[5]}" y2="{axis_y}" stroke="{t['hanko']}" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="{xs[5]}" y1="{axis_y}" x2="{xs[5] + 15}" y2="{axis_y}" stroke="{t['hanko']}" stroke-width="2"/>
+  <polygon points="{xs[5] + 21},{axis_y} {xs[5] + 13},{axis_y - 4.2} {xs[5] + 13},{axis_y + 4.2}" fill="{t['hanko']}"/>
 
 {chr(10).join(nodes_svg)}'''
 
