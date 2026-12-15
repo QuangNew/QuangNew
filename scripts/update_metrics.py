@@ -7,9 +7,8 @@ Zero external dependencies (Python standard library only).
 2. Writes standalone modular SVG parts into `assets/parts/`:
      - 01-header-{en|ja}-{light|dark}.svg
      - 02-radar-codebase-{en|ja}-{light|dark}.svg
-     - 03-stack-{en|ja}-{light|dark}.svg
-     - 04-timeline-{en|ja}-{light|dark}.svg
-3. Composes all 4 parts seamlessly into ONE unified sheet for deployment:
+     - 03-timeline-{en|ja}-{light|dark}.svg
+3. Composes all 3 parts seamlessly into ONE unified sheet for deployment:
      - assets/profile-{en|ja}-{light|dark}.svg
 """
 
@@ -291,40 +290,6 @@ def part_radar_codebase(lang: str, theme_name: str, metrics: dict[str, Any]) -> 
     return body, height
 
 
-def part_stack(lang: str, theme_name: str) -> tuple[str, int]:
-    t = THEMES[theme_name]
-    height = 136
-
-    if lang == "ja":
-        title = "技術スタック"
-        items = [
-            ("言語", "TypeScript · Rust · C# · Python · Java · C++ · Dart", 28, 56),
-            ("フレームワーク", "ASP.NET Core 10 · React 19 · Next.js · Tauri 2 · Flutter", 436, 56),
-            ("DB・クラウド", "PostgreSQL / PostGIS · Supabase · SQL Server · Azure · Docker", 28, 102),
-            ("AI・組込・探求中", "Local LLM / RAG · OCR · Playwright · ESP32 / RPi · Three.js", 436, 102),
-        ]
-    else:
-        title = "TECHNICAL STACK"
-        items = [
-            ("LANGUAGES", "TypeScript · Rust · C# · Python · Java · C++ · Dart", 28, 56),
-            ("FRAMEWORKS", "ASP.NET Core 10 · React 19 · Next.js · Tauri 2 · Flutter", 436, 56),
-            ("DATA & CLOUD", "PostgreSQL / PostGIS · Supabase · SQL Server · Azure · Docker", 28, 102),
-            ("AI, EDGE & EXPLORING", "Local LLM / RAG · OCR · Playwright · ESP32 / RPi · Three.js", 436, 102),
-        ]
-
-    cells = []
-    for k, v, x, y in items:
-        cells.append(
-            f'  <text x="{x}" y="{y}" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="{t["text_muted"]}">{esc(k)}</text>\n'
-            f'  <text x="{x}" y="{y + 18}" class="sans" font-size="11.8" font-weight="600" fill="{t["text"]}">{esc(v)}</text>'
-        )
-
-    body = f'''  <text x="28" y="30" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="{t['text_muted']}">{esc(title)}</text>
-{chr(10).join(cells)}'''
-
-    return body, height
-
-
 def part_timeline(lang: str, theme_name: str) -> tuple[str, int]:
     t = THEMES[theme_name]
     height = 148
@@ -432,15 +397,13 @@ def main() -> int:
         for theme in ("light", "dark"):
             p1 = part_header(lang, theme)
             p2 = part_radar_codebase(lang, theme, metrics)
-            p3 = part_stack(lang, theme)
-            p4 = part_timeline(lang, theme)
+            p3 = part_timeline(lang, theme)
 
             # 1) Save individual modular SVG parts for maintenance & reuse
             part_specs = [
                 ("01-header", p1, "Profile Header"),
                 ("02-radar-codebase", p2, "Engineering Profile & Codebase"),
-                ("03-stack", p3, "Technical Stack"),
-                ("04-timeline", p4, "Timeline & Roadmap"),
+                ("03-timeline", p3, "Timeline & Roadmap"),
             ]
             for name, (inner, h), label in part_specs:
                 (PARTS_DIR / f"{name}-{lang}-{theme}.svg").write_text(
@@ -451,7 +414,7 @@ def main() -> int:
 
             # 2) Compose all parts into ONE unified deployable SVG block
             unified = compose_unified_svg(
-                [p1, p2, p3, p4],
+                [p1, p2, p3],
                 theme,
                 "Ngô Hữu Chí Quang — Profile",
             )
