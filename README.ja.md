@@ -2,7 +2,7 @@
   <samp>
     <a href="./README.md">English</a> ·
     <strong>日本語</strong> ·
-    <a href="https://quangnew.github.io/portfolio">ポートフォリオ</a> ·
+    <a href="https://quangnew.dev">ポートフォリオ</a> ·
     <a href="mailto:nbxchiquang@gmail.com">メール</a>
   </samp>
 </p>
