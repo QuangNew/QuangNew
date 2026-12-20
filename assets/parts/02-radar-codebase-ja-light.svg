@@ -33,17 +33,17 @@
   <text x="125.1" y="95.0" text-anchor="end" class="sans" font-size="10.2" font-weight="600" fill="#57534E">日越ブリッジ</text>
 
   <text x="396" y="32" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#78716C">言語構成（公開オリジナル）</text>
-  <text x="812" y="32" text-anchor="end" class="mono" font-size="9.5" fill="#78716C">2026-12-16</text>
+  <text x="812" y="32" text-anchor="end" class="mono" font-size="9.5" fill="#78716C">2026-12-20</text>
   <circle cx="400" cy="54.5" r="3.4" fill="#2B6CB0"/>
   <text x="410" y="58" class="sans" font-size="11.5" font-weight="600" fill="#1C1B18">TypeScript</text>
-  <text x="812" y="58" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">40.5%</text>
+  <text x="812" y="58" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">40.3%</text>
   <rect x="396" y="65" width="416" height="6" rx="3" fill="#E7E4DC"/>
-  <rect x="396" y="65" width="168.5" height="6" rx="3" fill="#2B6CB0"/>
+  <rect x="396" y="65" width="167.6" height="6" rx="3" fill="#2B6CB0"/>
   <circle cx="400" cy="84.5" r="3.4" fill="#C2410C"/>
   <text x="410" y="88" class="sans" font-size="11.5" font-weight="600" fill="#1C1B18">Rust</text>
-  <text x="812" y="88" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">27.0%</text>
+  <text x="812" y="88" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">26.9%</text>
   <rect x="396" y="95" width="416" height="6" rx="3" fill="#E7E4DC"/>
-  <rect x="396" y="95" width="112.3" height="6" rx="3" fill="#C2410C"/>
+  <rect x="396" y="95" width="111.9" height="6" rx="3" fill="#C2410C"/>
   <circle cx="400" cy="114.5" r="3.4" fill="#6D28D9"/>
   <text x="410" y="118" class="sans" font-size="11.5" font-weight="600" fill="#1C1B18">C#</text>
   <text x="812" y="118" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">11.5%</text>
@@ -51,9 +51,9 @@
   <rect x="396" y="125" width="47.8" height="6" rx="3" fill="#6D28D9"/>
   <circle cx="400" cy="144.5" r="3.4" fill="#0F766E"/>
   <text x="410" y="148" class="sans" font-size="11.5" font-weight="600" fill="#1C1B18">Python</text>
-  <text x="812" y="148" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">7.4%</text>
+  <text x="812" y="148" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">7.5%</text>
   <rect x="396" y="155" width="416" height="6" rx="3" fill="#E7E4DC"/>
-  <rect x="396" y="155" width="30.8" height="6" rx="3" fill="#0F766E"/>
+  <rect x="396" y="155" width="31.2" height="6" rx="3" fill="#0F766E"/>
   <circle cx="400" cy="174.5" r="3.4" fill="#0284C7"/>
   <text x="410" y="178" class="sans" font-size="11.5" font-weight="600" fill="#1C1B18">Dart</text>
   <text x="812" y="178" text-anchor="end" class="mono" font-size="10.8" fill="#57534E">5.3%</text>
